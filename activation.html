@@ -3,134 +3,177 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>We've Moved!</title>
+    <title>Redirecting to Fantrive</title>
     <style>
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
         }
 
         body {
-            background: #0f172a; /* Dark sleek background */
-            color: #f8fafc;
+            background: #f8fafc;
+            color: #0f172a;
             display: flex;
             justify-content: center;
             align-items: center;
-            height: 100vh;
+            min-height: 100vh;
             text-align: center;
             padding: 20px;
         }
 
         .container {
-            max-width: 600px;
+            max-width: 520px;
+            width: 100%;
             padding: 40px 30px;
-            background: #1e293b;
-            border-radius: 16px;
-            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
-            border: 1px solid #334155;
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            border: 1px solid #e2e8f0;
         }
 
-        .icon {
-            font-size: 64px;
-            margin-bottom: 20px;
-            animation: float 3s ease-in-out infinite;
+        .shield-icon {
+            width: 56px;
+            height: 56px;
+            background: #eff6ff;
+            color: #2563eb;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px auto;
+            font-size: 26px;
         }
 
         h1 {
-            font-size: 2.5rem;
-            margin-bottom: 15px;
-            color: #38bdf8; /* Vibrant accent color */
+            font-size: 1.5rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #0f172a;
+        }
+
+        .destination-url {
+            font-size: 0.9rem;
+            color: #64748b;
+            background: #f1f5f9;
+            padding: 8px 12px;
+            border-radius: 6px;
+            word-break: break-all;
+            margin-bottom: 24px;
+            border: 1px solid #cbd5e1;
+            font-family: monospace;
         }
 
         p {
-            font-size: 1.1rem;
-            color: #94a3b8;
-            line-height: 1.6;
-            margin-bottom: 25px;
+            font-size: 0.95rem;
+            color: #475569;
+            line-height: 1.5;
+            margin-bottom: 24px;
         }
 
-        .redirect-box {
-            background: #0f172a;
-            padding: 15px;
-            border-radius: 8px;
-            border: 1px dashed #38bdf8;
-            display: inline-block;
+        .redirect-status {
+            font-size: 0.9rem;
+            color: #64748b;
             margin-bottom: 20px;
         }
 
         .countdown {
-            font-weight: bold;
-            color: #f43f5e; /* Eye-catching red/pink for the timer */
-            font-size: 1.3rem;
+            font-weight: 600;
+            color: #2563eb;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
         }
 
         .btn {
             display: inline-block;
-            padding: 12px 24px;
-            background: #38bdf8;
-            color: #0f172a;
+            padding: 10px 20px;
+            font-size: 0.95rem;
             text-decoration: none;
-            font-weight: 600;
-            border-radius: 8px;
-            transition: all 0.3s ease;
+            font-weight: 500;
+            border-radius: 6px;
+            transition: all 0.2s ease;
+            cursor: pointer;
         }
 
-        .btn:hover {
-            background: #0ea5e9;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(56, 189, 248, 0.3);
+        .btn-primary {
+            background: #2563eb;
+            color: #ffffff;
+            border: 1px solid #2563eb;
         }
 
-        /* Simple floating animation for visual style */
-        @keyframes float {
-            0% { transform: translateY(0px); }
-            50% { transform: translateY(-10px); }
-            100% { transform: translateY(0px); }
+        .btn-primary:hover {
+            background: #1d4ed8;
+        }
+
+        .btn-secondary {
+            background: #ffffff;
+            color: #475569;
+            border: 1px solid #cbd5e1;
+        }
+
+        .btn-secondary:hover {
+            background: #f8fafc;
+            color: #0f172a;
+        }
+
+        .footer-note {
+            margin-top: 30px;
+            font-size: 0.8rem;
+            color: #94a3b8;
+            border-top: 1px solid #f1f5f9;
+            padding-top: 15px;
         }
     </style>
 </head>
 <body>
 
     <div class="container">
-        <div class="icon">🚀</div>
-        <h1>We've Moved!</h1>
-        <p>This version of the website is no longer available. We have upgraded and shifted to a brand new home to serve you better.</p>
-        
-        <div class="redirect-box">
-            <span>Wait, redirecting you in <span id="timer" class="countdown">10</span> seconds...</span>
+        <div class="shield-icon">🛡️</div>
+        <h1>Redirecting to Fantrive</h1>
+        <p>You are being redirected to Fantrive. Please review the destination link below:</p>
+
+        <div id="destination-display" class="destination-url">https://fantrive.com</div>
+
+        <div class="redirect-status">
+            Redirecting automatically in <span id="timer" class="countdown">6</span>s...
         </div>
 
-        <div>
-            <p style="font-size: 0.9rem; margin-bottom: 10px;">Not redirecting? Click the link below:</p>
-            <a id="destination-link" href="https://nexorawebsite.com.ng" class="btn">Go to New Site</a>
+        <div class="btn-group">
+            <a id="destination-link" href="https://fantrive.com" class="btn btn-primary">Proceed Now</a>
+            <a href="javascript:history.back()" class="btn btn-secondary">Go Back</a>
+        </div>
+
+        <div class="footer-note">
+            Fantrive Redirect Notice
         </div>
     </div>
 
     <script>
-        // URL configuration - Change this to your actual new website link
-        const targetURL = "https://nexorawebsite.com.ng";
-        
-        // Update the button link programmatically just in case
-        document.getElementById('destination-link').href = targetURL;
+        // Target URL configuration
+        const targetURL = "https://fantrive.com";
 
-        let timeLeft = 10;
+        // Update DOM elements safely
+        document.getElementById('destination-link').href = targetURL;
+        document.getElementById('destination-display').textContent = targetURL;
+
+        let timeLeft = 6;
         const timerElement = document.getElementById('timer');
 
-        // Countdown interval loop
+        // Countdown timer loop
         const countdownInterval = setInterval(() => {
             timeLeft--;
             timerElement.textContent = timeLeft;
 
             if (timeLeft <= 0) {
                 clearInterval(countdownInterval);
-                timerElement.textContent = "0";
-                // Perform the redirection
-                window.location.href = targetURL;
+                window.location.replace(targetURL); // replace avoids back-button loops to this page
             }
         }, 1000);
     </script>
-
 </body>
 </html>
